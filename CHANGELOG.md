@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.15-beta.0 — 2026-11-18
+
+### Fixes
+
+- `config --status` counts Cloud Jev-only deployments in its policies row; it showed "None installed" beside a deployment the line under it called enforcing (#PR)
+- A machine that pulls policies from Cloud is pointed at Cloud, not at installing packs: `config --status` says "None deployed from Cloud" with the dashboard as its fix, and the `failproofai policies` empty state says "Deploy from Cloud" (#PR)
+- The "no pack is installed" warning is logged once per process instead of on every hook call, which buried the daemon log (#PR)
+
 ## 1.0.14-beta.0 — 2026-11-16
 
 ### Features
